@@ -1,0 +1,31 @@
+<!doctype html><html lang="en-IN"><head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Officer's Academy | Website demos</title>
+ <meta name="description" content="Compare three responsive Officer's Academy website designs.">
+ <link rel="icon" href="assets/icons/officer-experience.svg">
+ <link rel="stylesheet" href="assets/css/shared.css">
+ <style>
+ :root{--muted:#4e5e61;--paper:#f5f7f8;--ink:#13232e}
+ main{padding:clamp(2.8rem,6vw,6.5rem) 0}
+ .intro{text-align:center;margin-bottom:clamp(2rem,4vw,4rem)}
+ h1{font-size:clamp(2.1rem,5vw,4.8rem);letter-spacing:-.059em}
+ .intro p{font-weight:700;letter-spacing:.2em;font-size:.8rem;text-transform:uppercase;margin-bottom:.85rem}
+ section{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2vw,2rem)}
+ article{background:white;box-shadow:0 12px 32px #193f5211;overflow:hidden;border-radius:20px;border:1px solid #dfe7eb}
+ article a{display:flex;flex-direction:column;height:100%;position:relative}
+ article a:focus-visible{outline-offset:-5px}
+ article img{aspect-ratio:1.43;width:100%;transition:transform .5s var(--ease)}
+ article a:hover img{transform:scale(1.04)}
+ article:nth-child(2) img{object-position:30% 50%}
+ .card{padding:clamp(1.1rem,2vw,1.8rem);flex:1;display:flex;flex-direction:column;position:relative;background:white}
+ .swatches{display:flex;gap:6px;margin-bottom:1.1rem}
+ .swatches span{height:14px;width:25px;border-radius:20px}
+ .card h2{font-size:clamp(1.28rem,1.93vw,1.8rem);letter-spacing:-.046em}
+ .card p{margin:.7rem 0 1.55rem;line-height:1.5}
+ .open{margin-top:auto;display:block;width:fit-content;background:linear-gradient(110deg,#08b9ee,#20d6bb,#a3e635);border-radius:40px;padding:.8rem 1.5rem;font-weight:700}
+ article:nth-child(2) .open{background:#ffcf19;color:#063d4e;border-radius:6px}
+ article:nth-child(3) .open{background:#233f35;color:#fff}
+ @media(max-width:900px){section{grid-template-columns:1fr;max-width:510px;margin:auto}.card h2{font-size:1.6rem}article img{aspect-ratio:1.8}}
+ </style></head>
+ <body><main class="wrap"><div class="intro"><p>Website collection</p><h1>Officer's Academy</h1></div>
+ <section aria-label="Choose a design"><article><a href="demo-01-horizon.html"><img class="" src="assets/images/courtyard-salute.webp" srcset="assets/images/courtyard-salute-sm.webp 720w, assets/images/courtyard-salute.webp 1600w" sizes="(max-width:820px) 93vw, 34vw" alt="Cadets salute in formation in a school courtyard" width="1600" height="1200" fetchpriority=high decoding="async"><div class="card"><div class="swatches"><span title="#08B9EE" style="background:#08B9EE"></span><span title="#20D6BB" style="background:#20D6BB"></span><span title="#A3E635" style="background:#A3E635"></span></div><h2>Horizon</h2><p>A bright introduction to training, with an interactive program finder.</p><span class="open">Open demo</span></div></a></article><article><a href="demo-02-academic-excellence.html"><img class="" src="assets/images/classroom-lesson.webp" srcset="assets/images/classroom-lesson-sm.webp 720w, assets/images/classroom-lesson.webp 1600w" sizes="(max-width:820px) 93vw, 34vw" alt="Cadets in green berets listening to an instructor in class" width="1600" height="1200" fetchpriority=high decoding="async"><div class="card"><div class="swatches"><span title="#063D4E" style="background:#063D4E"></span><span title="#FFCF19" style="background:#FFCF19"></span><span title="#397532" style="background:#397532"></span></div><h2>Academic Excellence</h2><p>A family guide to school and defence preparation, organised by study stage.</p><span class="open">Open demo</span></div></a></article><article><a href="demo-03-officer-experience.html"><img class="" src="assets/images/assembly-leader.webp" srcset="assets/images/assembly-leader-sm.webp 720w, assets/images/assembly-leader.webp 1600w" sizes="(max-width:820px) 93vw, 34vw" alt="A student leads an assembly from a raised platform" width="1600" height="1200" fetchpriority=high decoding="async"><div class="card"><div class="swatches"><span title="#233F35" style="background:#233F35"></span><span title="#B3C9B7" style="background:#B3C9B7"></span><span title="#C79D5B" style="background:#C79D5B"></span></div><h2>The Officer Experience</h2><p>An illustrated journey from study to leadership, told through moving photographs.</p><span class="open">Open demo</span></div></a></article></section><div style="text-align:center;margin-top:2rem"><a href="compare.html" style="display:inline-flex;align-items:center;min-height:46px;font-weight:bold;text-decoration:underline;text-underline-offset:5px">Preview on phone, tablet and desktop</a></div></main></body></html>

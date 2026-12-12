@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-IN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Officer's Academy | Responsive preview</title>
+<link rel="icon" href="assets/icons/officer-experience.svg">
+<link rel="stylesheet" href="assets/css/shared.css">
+<style>
+:root{--ink:#162c33;--line:#d0dbdb;--muted:#475f66;--paper:#f0f3f4}
+body{height:100vh;height:100dvh;display:flex;flex-direction:column}
+aside{background:white;padding:12px max(3%,14px);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;box-shadow:0 2px 6px #0001}
+aside a{display:inline-flex;align-items:center;justify-content:center;font-size:.95rem;font-weight:bold;min-height:44px}
+aside a:first-child{color:#305563;text-decoration:underline;text-underline-offset:5px}
+#open{background:#16373e;color:white;padding:9px 18px;border-radius:8px}
+aside select{margin:0;width:auto;max-width:100%;font-size:.98rem}
+aside div{display:flex;gap:12px;flex-wrap:wrap}
+main{min-height:0;flex:1;overflow:hidden;margin:1rem;display:grid;place-items:center}
+#device{background:white;overflow:hidden;border-radius:9px;box-shadow:0 8px 24px #0002}
+iframe{display:block;border:0;transform-origin:top left}
+@media(max-width:700px){aside{gap:9px;padding:8px 12px}aside div{order:3;width:100%;display:grid;grid-template-columns:1.45fr 1fr;gap:8px}aside select{min-width:0;width:100%;padding:.62rem .38rem;padding-right:1.6rem;background-position:right .4rem center}main{margin:5px}}
+</style></head>
+<body>
+<aside>
+<a href="index.html">All designs</a>
+<div><select id="design" aria-label="Design">
+<option value="demo-01-horizon.html">Horizon</option>
+<option value="demo-02-academic-excellence.html">Academic Excellence</option>
+<option value="demo-03-officer-experience.html">The Officer Experience</option>
+</select>
+<select id="device-size" aria-label="Preview width">
+<option value="0">Fit window</option>
+<option value="390">Phone · 390px</option>
+<option value="768">Tablet · 768px</option>
+<option value="1440">Desktop · 1440px</option>
+<option value="320">Small phone · 320px</option>
+<option value="1920">Wide · 1920px</option>
+</select></div>
+<a href="demo-01-horizon.html" id="open">Open demo</a></aside>
+<main><div id="device"><iframe title="Live website preview" allowfullscreen></iframe></div></main>
+<script>
+const choice=document.querySelector('#design'),size=document.querySelector('#device-size'),box=document.querySelector('main'),device=document.querySelector('#device'),preview=document.querySelector('iframe');
+function fit(){
+ const w=+size.value||box.clientWidth;
+ const scale=Math.min(1,box.clientWidth/w);
+ const height=Math.floor(box.clientHeight/scale);
+ device.style.width=Math.floor(w*scale)+'px';device.style.height=Math.floor(height*scale)+'px';
+ preview.width=w;preview.height=height;preview.style.transform='scale('+scale+')';
+}
+function choose(){preview.src=choice.value;document.querySelector('#open').href=choice.value;fit()}
+choice.addEventListener('change',choose);
+size.addEventListener('change',fit);
+window.addEventListener('resize',fit);
+new ResizeObserver(fit).observe(box);
+choose();
+</script></body></html>
